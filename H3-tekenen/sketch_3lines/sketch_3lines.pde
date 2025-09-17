@@ -1,0 +1,10 @@
+size(400,400);
+stroke(255,0,0);
+strokeWeight(25);
+line(50,50,350,350);
+strokeWeight(15);
+stroke(0,128,0);
+line(100,25,25,250);
+stroke(255,165,0);
+strokeWeight(12);
+line(55,55,50,350);
